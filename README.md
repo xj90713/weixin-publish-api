@@ -8,6 +8,8 @@ Standalone Markdown-to-WeChat publishing service for WeChat Official Accounts.
 
 It also ships with a built-in browser editor at `http://127.0.0.1:8787/` so you can preview themes, submit articles, and query job status without building a separate frontend.
 
+![Editor preview](editor-preview.png)
+
 ## Highlights
 
 - Async publish workflow with job status tracking
