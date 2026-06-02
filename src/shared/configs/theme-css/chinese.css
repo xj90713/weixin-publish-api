@@ -1,0 +1,35 @@
+#nice {
+  color: #3a2f2b;
+  letter-spacing: 0.04em;
+}
+
+#nice h1 {
+  color: #7a1f1f;
+  font-size: 1.9em;
+  font-weight: 700;
+  text-align: center;
+}
+
+#nice h2 {
+  color: #7a1f1f;
+  background: linear-gradient(180deg, #fff8ef 0%, #f7ead9 100%);
+  border: 1px solid #d8b98c;
+  border-left: 6px solid #a63f3f;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+#nice blockquote {
+  background: #fcf6ed;
+  border-left: 4px solid #a63f3f;
+  color: #5c4033;
+}
+
+#nice a {
+  color: #8f2d2d;
+  border-bottom: 1px solid rgba(143, 45, 45, 0.35);
+}
+
+#nice strong {
+  color: #8f2d2d;
+}

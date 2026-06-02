@@ -1,0 +1,69 @@
+{
+  "name": "weixin-publish-api",
+  "type": "module",
+  "version": "2.1.0",
+  "private": false,
+  "description": "WeChat Publish API | 微信公众号 Markdown 发布 API 服务",
+  "homepage": "https://github.com/xj90713/weixin-publish-api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xj90713/weixin-publish-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xj90713/weixin-publish-api/issues"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "start": "node --import tsx/esm run.mjs",
+    "dev": "node --import tsx/esm --watch run.mjs",
+    "test": "node --import tsx/esm --test test/*.test.ts",
+    "lint": "eslint . --fix",
+    "type-check": "tsc --project tsconfig.json --noEmit",
+    "postinstall": "node ./scripts/postinstall.mjs",
+    "inspector": "pnpx node-modules-inspector"
+  },
+  "dependencies": {
+    "@antv/infographic": "^0.2.19",
+    "@codemirror/autocomplete": "^6.20.2",
+    "@codemirror/commands": "^6.10.3",
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-javascript": "^6.2.5",
+    "@codemirror/lang-markdown": "^6.5.0",
+    "@codemirror/language": "^6.12.3",
+    "@codemirror/language-data": "^6.5.2",
+    "@codemirror/lint": "^6.9.6",
+    "@codemirror/search": "^6.7.0",
+    "@codemirror/state": "6.6.0",
+    "@codemirror/view": "6.42.1",
+    "@fsegurai/codemirror-theme-vscode-dark": "^6.2.6",
+    "@fsegurai/codemirror-theme-vscode-light": "^6.2.6",
+    "@replit/codemirror-indentation-markers": "^6.5.3",
+    "axios": "^1.16.0",
+    "es-toolkit": "^1.46.1",
+    "fflate": "^0.8.2",
+    "front-matter": "^4.0.2",
+    "highlight.js": "^11.11.1",
+    "isomorphic-dompurify": "^3.12.0",
+    "juice": "^11.1.1",
+    "marked": "^18.0.3",
+    "mermaid": "^11.15.0",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "9.0.0",
+    "@types/node": "^25.7.0",
+    "eslint": "^10.3.0",
+    "eslint-plugin-format": "^2.0.1",
+    "prettier": "2.8.8",
+    "simple-git-hooks": "^2.13.1",
+    "typescript": "~6.0.3"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "npx lint-staged"
+  },
+  "lint-staged": {
+    "*": "eslint --fix"
+  }
+}

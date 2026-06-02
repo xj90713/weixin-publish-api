@@ -1,0 +1,22 @@
+{
+  "themes": [
+    {
+      "id": "markdowncn-orange-heart",
+      "name": "橙心",
+      "source": "markdown.com.cn",
+      "css": "#nice h2 { border-bottom: 2px solid rgb(239, 112, 96); font-size: 1.3em; }\n#nice h2 .content { display: inline-block; font-weight: bold; background: rgb(239, 112, 96); color: #ffffff; padding: 3px 10px 1px; border-top-right-radius: 3px; border-top-left-radius: 3px; margin-right: 3px; }\n#nice blockquote { border-left-color: rgb(239, 112, 96); background: #fff9f9; }\n#nice a { color: rgb(239, 112, 96); border-bottom: 1px solid rgb(239, 112, 96); }\n#nice p code, #nice li code { color: rgb(239, 112, 96); }"
+    },
+    {
+      "id": "markdowncn-ink-black",
+      "name": "墨黑",
+      "source": "markdown.com.cn",
+      "css": "#nice p { font-size: 17px; word-spacing: 3px; letter-spacing: 1px; }\n#nice h2 .content { background-color: #5c5c5c; color: white; padding: 5px 15px; border-radius: 1px; }\n#nice hr { border-top: 1px dashed #dddddd; }\n#nice img { border-radius: 5px; }"
+    },
+    {
+      "id": "markdowncn-purple-bloom",
+      "name": "姹紫",
+      "source": "markdown.com.cn",
+      "css": "#nice { font-size: 15px; letter-spacing: 0.05em; color: #595959; }\n#nice h1 { color: #773098; }\n#nice h2 { color: #773098; font-size: 22px; width: 85%; font-weight: bold; }\n#nice blockquote { border-left: 3px solid #9654B5; border-right: 1px solid #9654B5; background: #FBF9FD; }\n#nice a { color: #773098; border-bottom: 1px solid #773098; }\n#nice strong { color: #773098; }"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: publish-api
+  labels:
+    app: publish-api
+spec:
+  selector:
+    app: publish-api
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

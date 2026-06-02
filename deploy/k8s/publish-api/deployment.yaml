@@ -1,0 +1,63 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: publish-api
+  labels:
+    app: publish-api
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: publish-api
+  template:
+    metadata:
+      labels:
+        app: publish-api
+    spec:
+      containers:
+        - name: publish-api
+          image: nexus.gp51.com/ai/publish-api:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8787
+          env:
+            - name: PUBLISH_API_HOST
+              value: 0.0.0.0
+            - name: PUBLISH_API_PORT
+              value: '8787'
+            - name: PUBLISH_API_DATA_DIR
+              value: /data
+            - name: WECHAT_APP_ID
+              valueFrom:
+                secretKeyRef:
+                  name: publish-api
+                  key: WECHAT_APP_ID
+            - name: WECHAT_APP_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: publish-api
+                  key: WECHAT_APP_SECRET
+          volumeMounts:
+            - name: publish-api-data
+              mountPath: /data
+          readinessProbe:
+            tcpSocket:
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            tcpSocket:
+              port: http
+            initialDelaySeconds: 15
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: 500m
+              memory: 512Mi
+      volumes:
+        - name: publish-api-data
+          emptyDir: {}
